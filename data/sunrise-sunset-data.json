@@ -1,0 +1,1127 @@
+{
+  "location": "BUENOS AIRES",
+  "months_data": [
+    {
+      "month": 9,
+      "year": 2025,
+      "sunrise_sunset_data": [
+        {
+          "day": 1,
+          "dawn": "06:46",
+          "sunrise": "07:12",
+          "sunrise_azimuth": 80,
+          "sunset": "18:35",
+          "sunset_azimuth": 279,
+          "dusk": "19:00"
+        },
+        {
+          "day": 2,
+          "dawn": "06:45",
+          "sunrise": "07:10",
+          "sunrise_azimuth": 81,
+          "sunset": "18:35",
+          "sunset_azimuth": 278,
+          "dusk": "19:01"
+        },
+        {
+          "day": 3,
+          "dawn": "06:44",
+          "sunrise": "07:09",
+          "sunrise_azimuth": 81,
+          "sunset": "18:36",
+          "sunset_azimuth": 278,
+          "dusk": "19:01"
+        },
+        {
+          "day": 4,
+          "dawn": "06:42",
+          "sunrise": "07:07",
+          "sunrise_azimuth": 81,
+          "sunset": "18:37",
+          "sunset_azimuth": 277,
+          "dusk": "19:02"
+        },
+        {
+          "day": 5,
+          "dawn": "06:41",
+          "sunrise": "07:06",
+          "sunrise_azimuth": 82,
+          "sunset": "18:37",
+          "sunset_azimuth": 277,
+          "dusk": "19:03"
+        },
+        {
+          "day": 6,
+          "dawn": "06:40",
+          "sunrise": "07:05",
+          "sunrise_azimuth": 82,
+          "sunset": "18:38",
+          "sunset_azimuth": 277,
+          "dusk": "19:03"
+        },
+        {
+          "day": 7,
+          "dawn": "06:38",
+          "sunrise": "07:03",
+          "sunrise_azimuth": 83,
+          "sunset": "18:39",
+          "sunset_azimuth": 276,
+          "dusk": "19:04"
+        },
+        {
+          "day": 8,
+          "dawn": "06:37",
+          "sunrise": "07:02",
+          "sunrise_azimuth": 83,
+          "sunset": "18:40",
+          "sunset_azimuth": 276,
+          "dusk": "19:05"
+        },
+        {
+          "day": 9,
+          "dawn": "06:35",
+          "sunrise": "07:01",
+          "sunrise_azimuth": 84,
+          "sunset": "18:40",
+          "sunset_azimuth": 275,
+          "dusk": "19:05"
+        },
+        {
+          "day": 10,
+          "dawn": "06:34",
+          "sunrise": "06:59",
+          "sunrise_azimuth": 84,
+          "sunset": "18:41",
+          "sunset_azimuth": 275,
+          "dusk": "19:06"
+        },
+        {
+          "day": 11,
+          "dawn": "06:33",
+          "sunrise": "06:58",
+          "sunrise_azimuth": 85,
+          "sunset": "18:42",
+          "sunset_azimuth": 274,
+          "dusk": "19:07"
+        },
+        {
+          "day": 12,
+          "dawn": "06:31",
+          "sunrise": "06:56",
+          "sunrise_azimuth": 85,
+          "sunset": "18:42",
+          "sunset_azimuth": 274,
+          "dusk": "19:08"
+        },
+        {
+          "day": 13,
+          "dawn": "06:30",
+          "sunrise": "06:55",
+          "sunrise_azimuth": 86,
+          "sunset": "18:43",
+          "sunset_azimuth": 273,
+          "dusk": "19:08"
+        },
+        {
+          "day": 14,
+          "dawn": "06:28",
+          "sunrise": "06:53",
+          "sunrise_azimuth": 86,
+          "sunset": "18:44",
+          "sunset_azimuth": 273,
+          "dusk": "19:09"
+        },
+        {
+          "day": 15,
+          "dawn": "06:27",
+          "sunrise": "06:52",
+          "sunrise_azimuth": 86,
+          "sunset": "18:44",
+          "sunset_azimuth": 272,
+          "dusk": "19:10"
+        },
+        {
+          "day": 16,
+          "dawn": "06:26",
+          "sunrise": "06:51",
+          "sunrise_azimuth": 87,
+          "sunset": "18:45",
+          "sunset_azimuth": 272,
+          "dusk": "19:10"
+        },
+        {
+          "day": 17,
+          "dawn": "06:24",
+          "sunrise": "06:49",
+          "sunrise_azimuth": 87,
+          "sunset": "18:46",
+          "sunset_azimuth": 271,
+          "dusk": "19:11"
+        },
+        {
+          "day": 18,
+          "dawn": "06:23",
+          "sunrise": "06:48",
+          "sunrise_azimuth": 88,
+          "sunset": "18:47",
+          "sunset_azimuth": 271,
+          "dusk": "19:12"
+        },
+        {
+          "day": 19,
+          "dawn": "06:21",
+          "sunrise": "06:46",
+          "sunrise_azimuth": 88,
+          "sunset": "18:47",
+          "sunset_azimuth": 271,
+          "dusk": "19:12"
+        },
+        {
+          "day": 20,
+          "dawn": "06:20",
+          "sunrise": "06:45",
+          "sunrise_azimuth": 89,
+          "sunset": "18:48",
+          "sunset_azimuth": 270,
+          "dusk": "19:13"
+        },
+        {
+          "day": 21,
+          "dawn": "06:18",
+          "sunrise": "06:44",
+          "sunrise_azimuth": 89,
+          "sunset": "18:49",
+          "sunset_azimuth": 270,
+          "dusk": "19:14"
+        },
+        {
+          "day": 22,
+          "dawn": "06:17",
+          "sunrise": "06:42",
+          "sunrise_azimuth": 90,
+          "sunset": "18:49",
+          "sunset_azimuth": 269,
+          "dusk": "19:15"
+        },
+        {
+          "day": 23,
+          "dawn": "06:16",
+          "sunrise": "06:41",
+          "sunrise_azimuth": 90,
+          "sunset": "18:50",
+          "sunset_azimuth": 269,
+          "dusk": "19:15"
+        },
+        {
+          "day": 24,
+          "dawn": "06:14",
+          "sunrise": "06:39",
+          "sunrise_azimuth": 91,
+          "sunset": "18:51",
+          "sunset_azimuth": 268,
+          "dusk": "19:16"
+        },
+        {
+          "day": 25,
+          "dawn": "06:13",
+          "sunrise": "06:38",
+          "sunrise_azimuth": 91,
+          "sunset": "18:52",
+          "sunset_azimuth": 268,
+          "dusk": "19:17"
+        },
+        {
+          "day": 26,
+          "dawn": "06:11",
+          "sunrise": "06:36",
+          "sunrise_azimuth": 92,
+          "sunset": "18:52",
+          "sunset_azimuth": 267,
+          "dusk": "19:18"
+        },
+        {
+          "day": 27,
+          "dawn": "06:10",
+          "sunrise": "06:35",
+          "sunrise_azimuth": 92,
+          "sunset": "18:53",
+          "sunset_azimuth": 267,
+          "dusk": "19:18"
+        },
+        {
+          "day": 28,
+          "dawn": "06:08",
+          "sunrise": "06:34",
+          "sunrise_azimuth": 93,
+          "sunset": "18:54",
+          "sunset_azimuth": 266,
+          "dusk": "19:19"
+        },
+        {
+          "day": 29,
+          "dawn": "06:07",
+          "sunrise": "06:32",
+          "sunrise_azimuth": 93,
+          "sunset": "18:55",
+          "sunset_azimuth": 266,
+          "dusk": "19:20"
+        },
+        {
+          "day": 30,
+          "dawn": "06:06",
+          "sunrise": "06:31",
+          "sunrise_azimuth": 94,
+          "sunset": "18:55",
+          "sunset_azimuth": 265,
+          "dusk": "19:21"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "year": 2025,
+      "sunrise_sunset_data": [
+        {
+          "day": 1,
+          "dawn": "06:04",
+          "sunrise": "06:29",
+          "sunrise_azimuth": 94,
+          "sunset": "18:56",
+          "sunset_azimuth": 265,
+          "dusk": "19:21"
+        },
+        {
+          "day": 2,
+          "dawn": "06:03",
+          "sunrise": "06:28",
+          "sunrise_azimuth": 95,
+          "sunset": "18:57",
+          "sunset_azimuth": 264,
+          "dusk": "19:22"
+        },
+        {
+          "day": 3,
+          "dawn": "06:01",
+          "sunrise": "06:27",
+          "sunrise_azimuth": 95,
+          "sunset": "18:58",
+          "sunset_azimuth": 264,
+          "dusk": "19:23"
+        },
+        {
+          "day": 4,
+          "dawn": "06:00",
+          "sunrise": "06:25",
+          "sunrise_azimuth": 95,
+          "sunset": "18:58",
+          "sunset_azimuth": 263,
+          "dusk": "19:24"
+        },
+        {
+          "day": 5,
+          "dawn": "05:58",
+          "sunrise": "06:24",
+          "sunrise_azimuth": 96,
+          "sunset": "18:59",
+          "sunset_azimuth": 263,
+          "dusk": "19:25"
+        },
+        {
+          "day": 6,
+          "dawn": "05:57",
+          "sunrise": "06:22",
+          "sunrise_azimuth": 96,
+          "sunset": "19:00",
+          "sunset_azimuth": 263,
+          "dusk": "19:25"
+        },
+        {
+          "day": 7,
+          "dawn": "05:56",
+          "sunrise": "06:21",
+          "sunrise_azimuth": 97,
+          "sunset": "19:01",
+          "sunset_azimuth": 262,
+          "dusk": "19:26"
+        },
+        {
+          "day": 8,
+          "dawn": "05:54",
+          "sunrise": "06:20",
+          "sunrise_azimuth": 97,
+          "sunset": "19:02",
+          "sunset_azimuth": 262,
+          "dusk": "19:27"
+        },
+        {
+          "day": 9,
+          "dawn": "05:53",
+          "sunrise": "06:18",
+          "sunrise_azimuth": 98,
+          "sunset": "19:02",
+          "sunset_azimuth": 261,
+          "dusk": "19:28"
+        },
+        {
+          "day": 10,
+          "dawn": "05:52",
+          "sunrise": "06:17",
+          "sunrise_azimuth": 98,
+          "sunset": "19:03",
+          "sunset_azimuth": 261,
+          "dusk": "19:29"
+        },
+        {
+          "day": 11,
+          "dawn": "05:50",
+          "sunrise": "06:16",
+          "sunrise_azimuth": 99,
+          "sunset": "19:04",
+          "sunset_azimuth": 260,
+          "dusk": "19:30"
+        },
+        {
+          "day": 12,
+          "dawn": "05:49",
+          "sunrise": "06:14",
+          "sunrise_azimuth": 99,
+          "sunset": "19:05",
+          "sunset_azimuth": 260,
+          "dusk": "19:30"
+        },
+        {
+          "day": 13,
+          "dawn": "05:47",
+          "sunrise": "06:13",
+          "sunrise_azimuth": 100,
+          "sunset": "19:06",
+          "sunset_azimuth": 259,
+          "dusk": "19:31"
+        },
+        {
+          "day": 14,
+          "dawn": "05:46",
+          "sunrise": "06:12",
+          "sunrise_azimuth": 100,
+          "sunset": "19:06",
+          "sunset_azimuth": 259,
+          "dusk": "19:32"
+        },
+        {
+          "day": 15,
+          "dawn": "05:45",
+          "sunrise": "06:10",
+          "sunrise_azimuth": 101,
+          "sunset": "19:07",
+          "sunset_azimuth": 258,
+          "dusk": "19:33"
+        },
+        {
+          "day": 16,
+          "dawn": "05:43",
+          "sunrise": "06:09",
+          "sunrise_azimuth": 101,
+          "sunset": "19:08",
+          "sunset_azimuth": 258,
+          "dusk": "19:34"
+        },
+        {
+          "day": 17,
+          "dawn": "05:42",
+          "sunrise": "06:08",
+          "sunrise_azimuth": 101,
+          "sunset": "19:09",
+          "sunset_azimuth": 257,
+          "dusk": "19:35"
+        },
+        {
+          "day": 18,
+          "dawn": "05:41",
+          "sunrise": "06:07",
+          "sunrise_azimuth": 102,
+          "sunset": "19:10",
+          "sunset_azimuth": 257,
+          "dusk": "19:36"
+        },
+        {
+          "day": 19,
+          "dawn": "05:40",
+          "sunrise": "06:05",
+          "sunrise_azimuth": 102,
+          "sunset": "19:11",
+          "sunset_azimuth": 257,
+          "dusk": "19:37"
+        },
+        {
+          "day": 20,
+          "dawn": "05:38",
+          "sunrise": "06:04",
+          "sunrise_azimuth": 103,
+          "sunset": "19:12",
+          "sunset_azimuth": 256,
+          "dusk": "19:38"
+        },
+        {
+          "day": 21,
+          "dawn": "05:37",
+          "sunrise": "06:03",
+          "sunrise_azimuth": 103,
+          "sunset": "19:12",
+          "sunset_azimuth": 256,
+          "dusk": "19:39"
+        },
+        {
+          "day": 22,
+          "dawn": "05:36",
+          "sunrise": "06:02",
+          "sunrise_azimuth": 104,
+          "sunset": "19:13",
+          "sunset_azimuth": 255,
+          "dusk": "19:39"
+        },
+        {
+          "day": 23,
+          "dawn": "05:35",
+          "sunrise": "06:01",
+          "sunrise_azimuth": 104,
+          "sunset": "19:14",
+          "sunset_azimuth": 255,
+          "dusk": "19:40"
+        },
+        {
+          "day": 24,
+          "dawn": "05:33",
+          "sunrise": "06:00",
+          "sunrise_azimuth": 105,
+          "sunset": "19:15",
+          "sunset_azimuth": 254,
+          "dusk": "19:41"
+        },
+        {
+          "day": 25,
+          "dawn": "05:32",
+          "sunrise": "05:58",
+          "sunrise_azimuth": 105,
+          "sunset": "19:16",
+          "sunset_azimuth": 254,
+          "dusk": "19:42"
+        },
+        {
+          "day": 26,
+          "dawn": "05:31",
+          "sunrise": "05:57",
+          "sunrise_azimuth": 105,
+          "sunset": "19:17",
+          "sunset_azimuth": 254,
+          "dusk": "19:43"
+        },
+        {
+          "day": 27,
+          "dawn": "05:30",
+          "sunrise": "05:56",
+          "sunrise_azimuth": 106,
+          "sunset": "19:18",
+          "sunset_azimuth": 253,
+          "dusk": "19:44"
+        },
+        {
+          "day": 28,
+          "dawn": "05:29",
+          "sunrise": "05:55",
+          "sunrise_azimuth": 106,
+          "sunset": "19:19",
+          "sunset_azimuth": 253,
+          "dusk": "19:45"
+        },
+        {
+          "day": 29,
+          "dawn": "05:28",
+          "sunrise": "05:54",
+          "sunrise_azimuth": 107,
+          "sunset": "19:20",
+          "sunset_azimuth": 252,
+          "dusk": "19:46"
+        },
+        {
+          "day": 30,
+          "dawn": "05:26",
+          "sunrise": "05:53",
+          "sunrise_azimuth": 107,
+          "sunset": "19:21",
+          "sunset_azimuth": 252,
+          "dusk": "19:47"
+        },
+        {
+          "day": 31,
+          "dawn": "05:25",
+          "sunrise": "05:52",
+          "sunrise_azimuth": 107,
+          "sunset": "19:21",
+          "sunset_azimuth": 252,
+          "dusk": "19:48"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "year": 2025,
+      "sunrise_sunset_data": [
+        {
+          "day": 1,
+          "dawn": "05:24",
+          "sunrise": "05:51",
+          "sunrise_azimuth": 108,
+          "sunset": "19:22",
+          "sunset_azimuth": 251,
+          "dusk": "19:49"
+        },
+        {
+          "day": 2,
+          "dawn": "05:23",
+          "sunrise": "05:50",
+          "sunrise_azimuth": 108,
+          "sunset": "19:23",
+          "sunset_azimuth": 251,
+          "dusk": "19:50"
+        },
+        {
+          "day": 3,
+          "dawn": "05:22",
+          "sunrise": "05:49",
+          "sunrise_azimuth": 109,
+          "sunset": "19:24",
+          "sunset_azimuth": 250,
+          "dusk": "19:51"
+        },
+        {
+          "day": 4,
+          "dawn": "05:21",
+          "sunrise": "05:48",
+          "sunrise_azimuth": 109,
+          "sunset": "19:25",
+          "sunset_azimuth": 250,
+          "dusk": "19:52"
+        },
+        {
+          "day": 5,
+          "dawn": "05:20",
+          "sunrise": "05:47",
+          "sunrise_azimuth": 109,
+          "sunset": "19:26",
+          "sunset_azimuth": 250,
+          "dusk": "19:53"
+        },
+        {
+          "day": 6,
+          "dawn": "05:19",
+          "sunrise": "05:46",
+          "sunrise_azimuth": 110,
+          "sunset": "19:27",
+          "sunset_azimuth": 249,
+          "dusk": "19:54"
+        },
+        {
+          "day": 7,
+          "dawn": "05:18",
+          "sunrise": "05:45",
+          "sunrise_azimuth": 110,
+          "sunset": "19:28",
+          "sunset_azimuth": 249,
+          "dusk": "19:55"
+        },
+        {
+          "day": 8,
+          "dawn": "05:17",
+          "sunrise": "05:45",
+          "sunrise_azimuth": 110,
+          "sunset": "19:29",
+          "sunset_azimuth": 248,
+          "dusk": "19:56"
+        },
+        {
+          "day": 9,
+          "dawn": "05:17",
+          "sunrise": "05:44",
+          "sunrise_azimuth": 111,
+          "sunset": "19:30",
+          "sunset_azimuth": 248,
+          "dusk": "19:58"
+        },
+        {
+          "day": 10,
+          "dawn": "05:16",
+          "sunrise": "05:43",
+          "sunrise_azimuth": 111,
+          "sunset": "19:31",
+          "sunset_azimuth": 248,
+          "dusk": "19:59"
+        },
+        {
+          "day": 11,
+          "dawn": "05:15",
+          "sunrise": "05:42",
+          "sunrise_azimuth": 112,
+          "sunset": "19:32",
+          "sunset_azimuth": 247,
+          "dusk": "20:00"
+        },
+        {
+          "day": 12,
+          "dawn": "05:14",
+          "sunrise": "05:42",
+          "sunrise_azimuth": 112,
+          "sunset": "19:33",
+          "sunset_azimuth": 247,
+          "dusk": "20:01"
+        },
+        {
+          "day": 13,
+          "dawn": "05:13",
+          "sunrise": "05:41",
+          "sunrise_azimuth": 112,
+          "sunset": "19:34",
+          "sunset_azimuth": 247,
+          "dusk": "20:02"
+        },
+        {
+          "day": 14,
+          "dawn": "05:12",
+          "sunrise": "05:40",
+          "sunrise_azimuth": 113,
+          "sunset": "19:35",
+          "sunset_azimuth": 246,
+          "dusk": "20:03"
+        },
+        {
+          "day": 15,
+          "dawn": "05:12",
+          "sunrise": "05:39",
+          "sunrise_azimuth": 113,
+          "sunset": "19:36",
+          "sunset_azimuth": 246,
+          "dusk": "20:04"
+        },
+        {
+          "day": 16,
+          "dawn": "05:11",
+          "sunrise": "05:39",
+          "sunrise_azimuth": 113,
+          "sunset": "19:37",
+          "sunset_azimuth": 246,
+          "dusk": "20:05"
+        },
+        {
+          "day": 17,
+          "dawn": "05:10",
+          "sunrise": "05:38",
+          "sunrise_azimuth": 113,
+          "sunset": "19:38",
+          "sunset_azimuth": 245,
+          "dusk": "20:06"
+        },
+        {
+          "day": 18,
+          "dawn": "05:10",
+          "sunrise": "05:38",
+          "sunrise_azimuth": 114,
+          "sunset": "19:39",
+          "sunset_azimuth": 245,
+          "dusk": "20:07"
+        },
+        {
+          "day": 19,
+          "dawn": "05:09",
+          "sunrise": "05:37",
+          "sunrise_azimuth": 114,
+          "sunset": "19:40",
+          "sunset_azimuth": 245,
+          "dusk": "20:08"
+        },
+        {
+          "day": 20,
+          "dawn": "05:09",
+          "sunrise": "05:37",
+          "sunrise_azimuth": 114,
+          "sunset": "19:41",
+          "sunset_azimuth": 245,
+          "dusk": "20:09"
+        },
+        {
+          "day": 21,
+          "dawn": "05:08",
+          "sunrise": "05:36",
+          "sunrise_azimuth": 115,
+          "sunset": "19:42",
+          "sunset_azimuth": 244,
+          "dusk": "20:10"
+        },
+        {
+          "day": 22,
+          "dawn": "05:07",
+          "sunrise": "05:36",
+          "sunrise_azimuth": 115,
+          "sunset": "19:43",
+          "sunset_azimuth": 244,
+          "dusk": "20:11"
+        },
+        {
+          "day": 23,
+          "dawn": "05:07",
+          "sunrise": "05:35",
+          "sunrise_azimuth": 115,
+          "sunset": "19:44",
+          "sunset_azimuth": 244,
+          "dusk": "20:12"
+        },
+        {
+          "day": 24,
+          "dawn": "05:07",
+          "sunrise": "05:35",
+          "sunrise_azimuth": 115,
+          "sunset": "19:45",
+          "sunset_azimuth": 244,
+          "dusk": "20:13"
+        },
+        {
+          "day": 25,
+          "dawn": "05:06",
+          "sunrise": "05:35",
+          "sunrise_azimuth": 116,
+          "sunset": "19:46",
+          "sunset_azimuth": 243,
+          "dusk": "20:14"
+        },
+        {
+          "day": 26,
+          "dawn": "05:06",
+          "sunrise": "05:34",
+          "sunrise_azimuth": 116,
+          "sunset": "19:47",
+          "sunset_azimuth": 243,
+          "dusk": "20:15"
+        },
+        {
+          "day": 27,
+          "dawn": "05:05",
+          "sunrise": "05:34",
+          "sunrise_azimuth": 116,
+          "sunset": "19:48",
+          "sunset_azimuth": 243,
+          "dusk": "20:16"
+        },
+        {
+          "day": 28,
+          "dawn": "05:05",
+          "sunrise": "05:34",
+          "sunrise_azimuth": 116,
+          "sunset": "19:48",
+          "sunset_azimuth": 243,
+          "dusk": "20:17"
+        },
+        {
+          "day": 29,
+          "dawn": "05:05",
+          "sunrise": "05:33",
+          "sunrise_azimuth": 117,
+          "sunset": "19:49",
+          "sunset_azimuth": 242,
+          "dusk": "20:18"
+        },
+        {
+          "day": 30,
+          "dawn": "05:04",
+          "sunrise": "05:33",
+          "sunrise_azimuth": 117,
+          "sunset": "19:50",
+          "sunset_azimuth": 242,
+          "dusk": "20:19"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "year": 2025,
+      "sunrise_sunset_data": [
+        {
+          "day": 1,
+          "dawn": "05:04",
+          "sunrise": "05:33",
+          "sunrise_azimuth": 117,
+          "sunset": "19:51",
+          "sunset_azimuth": 242,
+          "dusk": "20:20"
+        },
+        {
+          "day": 2,
+          "dawn": "05:04",
+          "sunrise": "05:33",
+          "sunrise_azimuth": 117,
+          "sunset": "19:52",
+          "sunset_azimuth": 242,
+          "dusk": "20:21"
+        },
+        {
+          "day": 3,
+          "dawn": "05:04",
+          "sunrise": "05:33",
+          "sunrise_azimuth": 117,
+          "sunset": "19:53",
+          "sunset_azimuth": 242,
+          "dusk": "20:22"
+        },
+        {
+          "day": 4,
+          "dawn": "05:04",
+          "sunrise": "05:33",
+          "sunrise_azimuth": 118,
+          "sunset": "19:54",
+          "sunset_azimuth": 241,
+          "dusk": "20:23"
+        },
+        {
+          "day": 5,
+          "dawn": "05:04",
+          "sunrise": "05:33",
+          "sunrise_azimuth": 118,
+          "sunset": "19:55",
+          "sunset_azimuth": 241,
+          "dusk": "20:24"
+        },
+        {
+          "day": 6,
+          "dawn": "05:04",
+          "sunrise": "05:33",
+          "sunrise_azimuth": 118,
+          "sunset": "19:55",
+          "sunset_azimuth": 241,
+          "dusk": "20:25"
+        },
+        {
+          "day": 7,
+          "dawn": "05:04",
+          "sunrise": "05:33",
+          "sunrise_azimuth": 118,
+          "sunset": "19:56",
+          "sunset_azimuth": 241,
+          "dusk": "20:26"
+        },
+        {
+          "day": 8,
+          "dawn": "05:04",
+          "sunrise": "05:33",
+          "sunrise_azimuth": 118,
+          "sunset": "19:57",
+          "sunset_azimuth": 241,
+          "dusk": "20:26"
+        },
+        {
+          "day": 9,
+          "dawn": "05:04",
+          "sunrise": "05:33",
+          "sunrise_azimuth": 118,
+          "sunset": "19:58",
+          "sunset_azimuth": 241,
+          "dusk": "20:27"
+        },
+        {
+          "day": 10,
+          "dawn": "05:04",
+          "sunrise": "05:33",
+          "sunrise_azimuth": 118,
+          "sunset": "19:59",
+          "sunset_azimuth": 241,
+          "dusk": "20:28"
+        },
+        {
+          "day": 11,
+          "dawn": "05:04",
+          "sunrise": "05:33",
+          "sunrise_azimuth": 119,
+          "sunset": "19:59",
+          "sunset_azimuth": 240,
+          "dusk": "20:29"
+        },
+        {
+          "day": 12,
+          "dawn": "05:04",
+          "sunrise": "05:33",
+          "sunrise_azimuth": 119,
+          "sunset": "20:00",
+          "sunset_azimuth": 240,
+          "dusk": "20:29"
+        },
+        {
+          "day": 13,
+          "dawn": "05:04",
+          "sunrise": "05:34",
+          "sunrise_azimuth": 119,
+          "sunset": "20:01",
+          "sunset_azimuth": 240,
+          "dusk": "20:30"
+        },
+        {
+          "day": 14,
+          "dawn": "05:05",
+          "sunrise": "05:34",
+          "sunrise_azimuth": 119,
+          "sunset": "20:01",
+          "sunset_azimuth": 240,
+          "dusk": "20:31"
+        },
+        {
+          "day": 15,
+          "dawn": "05:05",
+          "sunrise": "05:34",
+          "sunrise_azimuth": 119,
+          "sunset": "20:02",
+          "sunset_azimuth": 240,
+          "dusk": "20:32"
+        },
+        {
+          "day": 16,
+          "dawn": "05:05",
+          "sunrise": "05:35",
+          "sunrise_azimuth": 119,
+          "sunset": "20:03",
+          "sunset_azimuth": 240,
+          "dusk": "20:32"
+        },
+        {
+          "day": 17,
+          "dawn": "05:05",
+          "sunrise": "05:35",
+          "sunrise_azimuth": 119,
+          "sunset": "20:03",
+          "sunset_azimuth": 240,
+          "dusk": "20:33"
+        },
+        {
+          "day": 18,
+          "dawn": "05:06",
+          "sunrise": "05:35",
+          "sunrise_azimuth": 119,
+          "sunset": "20:04",
+          "sunset_azimuth": 240,
+          "dusk": "20:33"
+        },
+        {
+          "day": 19,
+          "dawn": "05:06",
+          "sunrise": "05:36",
+          "sunrise_azimuth": 119,
+          "sunset": "20:04",
+          "sunset_azimuth": 240,
+          "dusk": "20:34"
+        },
+        {
+          "day": 20,
+          "dawn": "05:07",
+          "sunrise": "05:36",
+          "sunrise_azimuth": 119,
+          "sunset": "20:05",
+          "sunset_azimuth": 240,
+          "dusk": "20:35"
+        },
+        {
+          "day": 21,
+          "dawn": "05:07",
+          "sunrise": "05:37",
+          "sunrise_azimuth": 119,
+          "sunset": "20:06",
+          "sunset_azimuth": 240,
+          "dusk": "20:35"
+        },
+        {
+          "day": 22,
+          "dawn": "05:08",
+          "sunrise": "05:37",
+          "sunrise_azimuth": 119,
+          "sunset": "20:06",
+          "sunset_azimuth": 240,
+          "dusk": "20:36"
+        },
+        {
+          "day": 23,
+          "dawn": "05:08",
+          "sunrise": "05:38",
+          "sunrise_azimuth": 119,
+          "sunset": "20:06",
+          "sunset_azimuth": 240,
+          "dusk": "20:36"
+        },
+        {
+          "day": 24,
+          "dawn": "05:09",
+          "sunrise": "05:38",
+          "sunrise_azimuth": 119,
+          "sunset": "20:07",
+          "sunset_azimuth": 240,
+          "dusk": "20:36"
+        },
+        {
+          "day": 25,
+          "dawn": "05:09",
+          "sunrise": "05:39",
+          "sunrise_azimuth": 119,
+          "sunset": "20:07",
+          "sunset_azimuth": 240,
+          "dusk": "20:37"
+        },
+        {
+          "day": 26,
+          "dawn": "05:10",
+          "sunrise": "05:39",
+          "sunrise_azimuth": 119,
+          "sunset": "20:08",
+          "sunset_azimuth": 240,
+          "dusk": "20:37"
+        },
+        {
+          "day": 27,
+          "dawn": "05:11",
+          "sunrise": "05:40",
+          "sunrise_azimuth": 119,
+          "sunset": "20:08",
+          "sunset_azimuth": 240,
+          "dusk": "20:37"
+        },
+        {
+          "day": 28,
+          "dawn": "05:11",
+          "sunrise": "05:41",
+          "sunrise_azimuth": 119,
+          "sunset": "20:08",
+          "sunset_azimuth": 240,
+          "dusk": "20:38"
+        },
+        {
+          "day": 29,
+          "dawn": "05:12",
+          "sunrise": "05:41",
+          "sunrise_azimuth": 119,
+          "sunset": "20:09",
+          "sunset_azimuth": 240,
+          "dusk": "20:38"
+        },
+        {
+          "day": 30,
+          "dawn": "05:13",
+          "sunrise": "05:42",
+          "sunrise_azimuth": 119,
+          "sunset": "20:09",
+          "sunset_azimuth": 240,
+          "dusk": "20:38"
+        },
+        {
+          "day": 31,
+          "dawn": "05:13",
+          "sunrise": "05:43",
+          "sunrise_azimuth": 119,
+          "sunset": "20:09",
+          "sunset_azimuth": 240,
+          "dusk": "20:38"
+        }
+      ]
+    }
+  ]
+}
